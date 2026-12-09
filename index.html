@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Magický realismus – myšlenková mapa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="map">
+    <svg id="lines" aria-hidden="true"></svg>
+
+    <section class="bubble root" id="root">
+      <h1>Magický realismus</h1>
+      <p>literární směr &bull; 2. pol. 20. století</p>
+    </section>
+
+    <section class="bubble explain" id="explain" data-parent="root">
+      <h2>Co to je?</h2>
+      <ul>
+        <li>realita se prolíná s <b>fantazií</b>, legendami, mytologií a folklórem</li>
+        <li>nadpřirozeno je <b>samozřejmost</b> &ndash; nikdo ho nevysvětluje</li>
+        <li class="more">znaky: sen + skutečnost, cestování v čase, dvojníci</li>
+        <li class="more">text často odkazuje sám na sebe (mystifikace)</li>
+        <li>hlavně v <b>Latinské Americe</b></li>
+      </ul>
+    </section>
+
+    <section class="bubble author marquez" id="m" data-parent="root">
+      <img src="images/marquez.jpg" alt="Gabriel García Márquez" />
+      <div>
+        <h2>Gabriel García Márquez</h2>
+        <p>Kolumbie &bull; 1927&ndash;2014</p>
+      </div>
+    </section>
+
+    <section class="bubble work marquez" id="m-work" data-parent="m">
+      <img src="images/sto_roku.png" alt="Sto roků samoty" />
+      <h3>Sto roků samoty <span>(1967)</span></h3>
+      <ul>
+        <li>světový <b>bestseller</b></li>
+        <li>sága 6 generací rodu <b>Buendíů</b> v městečku Macondo</li>
+        <li>rodové prokletí: samota a nedostatek lásky</li>
+        <li class="more">2 časové roviny: skutečná + mytologická (biblická)</li>
+        <li><b>magie:</b> létající koberce, kostka ledu jako kouzlo</li>
+        <li class="more">postavy žijí do vysokého věku</li>
+      </ul>
+    </section>
+
+    <section class="bubble info marquez" id="m-info" data-parent="m">
+      <h3>Info</h3>
+      <ul>
+        <li>* Aracataca, &dagger; Ciudad de México</li>
+        <li>novinář a spisovatel, <b>Nobelova cena</b></li>
+        <li>babička mu vyprávěla jihoamerické <b>mýty</b></li>
+        <li class="more">dědeček &ndash; liberální voják</li>
+        <li class="more">psal filmové scénáře</li>
+      </ul>
+    </section>
+
+    <section class="bubble author vian" id="v" data-parent="root">
+      <img src="images/vian_harcourt.jpg" alt="Boris Vian" />
+      <div>
+        <h2>Boris Vian</h2>
+        <p>Francie &bull; 1920&ndash;1959</p>
+      </div>
+    </section>
+
+    <section class="bubble work vian" id="v-work" data-parent="v">
+      <img src="images/waterlily.jpg" alt="Leknín" />
+      <h3>Pěna dní <span>(1947)</span></h3>
+      <ul>
+        <li>nejznámější román, bizarní příběh plný <b>fantazie</b></li>
+        <li>Chloé umírá &ndash; na plíci jí roste <b>leknín</b></li>
+        <li class="more">Colin se zadluží a hledá peníze na léčbu</li>
+        <li>svérázný humor, ironie, hra s jazykem</li>
+        <li class="more">téma: pomíjivost lidského štěstí</li>
+      </ul>
+    </section>
+
+    <section class="bubble info vian" id="v-info" data-parent="v">
+      <h3>Info</h3>
+      <ul>
+        <li>prozaik, dramatik, <b>jazzový trumpetista</b></li>
+        <li>pseudonym <b>Vernon Sullivan</b> (4 romány)</li>
+        <li><i>Naplivu na vaše hroby</i> &ndash; bestseller</li>
+        <li class="more">další: <i>Podzim v Pekingu</i>, <i>Motolice a plankton</i></li>
+        <li class="more">zemřel při promítání filmu podle svého románu</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
